@@ -4,9 +4,9 @@
 | Role | Name | GitHub |
 |------|------|--------|
 | Test Lead | Glyzelle Laresma | @glyyiii |
-| Developer | Gelrick Mamites | [@username] |
-| Manual & Non-Functional Tester | Mary Faith Lirasan | [@username] |
-| Automation Tester | Zyra Marie Glipa | [@username] |
+| Developer | Gelrick Mamites | [@mamitesgelrick@gmail.com] |
+| Manual & Non-Functional Tester | Mary Faith Lirasan | [@faithgulfo@gmail.com] |
+| Automation Tester | Zyra Marie Glipa | [@zyramarieglipa@gmail.com] |
 
 ## Stack
 - **Backend:** Python (FastAPI, SQLite)
