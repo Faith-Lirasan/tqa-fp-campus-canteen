@@ -5,7 +5,7 @@
 |------|------|--------|
 | Test Lead | Glyzelle Laresma | @glyyiii |
 | Developer | Gelrick Mamites | [@mamitesgelrick@gmail.com] |
-| Manual & Non-Functional Tester | Mary Faith Lirasan | [@Faith-lirasan] |
+| Manual & Non-Functional Tester | Mary Faith Lirasan | [@Faith-lirasan](https://github.com/Faith-Lirasan) |
 | Automation Tester | Zyra Marie Glipa | [@zipsieee|
 
 ## Stack
